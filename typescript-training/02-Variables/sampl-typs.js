@@ -1,0 +1,15 @@
+"use strict";
+let found = true;
+let grade = 88.6;
+let firstName = "Keith";
+let lastName = 'Turner';
+let middleInitial = 'A';
+let fullName = `${firstName} ${middleInitial} ${lastName}`;
+let age = 42;
+let address = `123 Main St.`;
+console.log(found);
+console.log(grade);
+console.log(fullName);
+console.log(age);
+console.log(address);
+console.log(`My name is ${fullName} and I am ${age} years old. I live at ${address}.`);
